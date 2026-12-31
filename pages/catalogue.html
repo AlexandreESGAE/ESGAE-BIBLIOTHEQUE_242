@@ -1,12 +1,9 @@
 <!DOCTYPE html>
 <html lang="fr">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Catalogue - ESGAE BIBLIOTHÈQUE</title>
-
     <link rel="stylesheet" href="../css/style.css">
 </head>
 
@@ -21,7 +18,6 @@
         <ul>
             <li><a href="../index.html">Accueil</a></li>
             <li><a href="catalogue.html">Catalogue</a></li>
-            <li><a href="support.html">Support_Cours</a></li>
             <li><a href="reglement.html">Règlement</a></li>
             <li><a href="emprunter.html">Emprunter</a></li>
         </ul>
@@ -30,74 +26,128 @@
     <main>
 
         <section>
-            <h2>Notre catalogue</h2>
-
+            <h2>Notre catalogue de livres</h2>
             <p>
-                Découvrez les ouvrages proposés par
-                ESGAE BIBLIOTHÈQUE et consultez leur disponibilité.
+                Découvrez notre sélection de livres destinés
+                aux étudiants et aux enseignants de l'ESGAE.
             </p>
         </section>
 
         <section>
-            <h2>Nos ouvrages disponibles</h2>
+            <h2>Nos livres disponibles</h2>
 
-            <p>
-                Les ouvrages ci-dessous sont des exemples
-                de présentation, en attendant l'inventaire réel.
-            </p>
+            <div class="catalogue-container">
+
+                <article class="carte-livre">
+                    <div class="couverture">ALGORITHMIQUE</div>
+                    <h3>Algorithmique</h3>
+                    <p>Auteur : À compléter</p>
+                    <p>Catégorie : Informatique</p>
+                    <p class="disponible">
+                        <span class="point-vert"></span>
+                        Disponible
+                    </p>
+                    <a href="emprunter.html" class="bouton-livre">
+                        Emprunter
+                    </a>
+                </article>
+
+                <article class="carte-livre">
+                    <div class="couverture">HTML & CSS</div>
+                    <h3>Développement Web</h3>
+                    <p>Auteur : À compléter</p>
+                    <p>Catégorie : Programmation</p>
+                    <p class="disponible">
+                        <span class="point-rouge"></span>
+                        Emprunté
+                    </p>
+                    <a href="emprunter.html" class="bouton-livre">
+                        Emprunter
+                    </a>
+                </article>
+
+                <article class="carte-livre">
+                    <div class="couverture">LANGAGE C</div>
+                    <h3>Programmation en C</h3>
+                    <p>Auteur : À compléter</p>
+                    <p>Catégorie : Programmation</p>
+                    <p class="disponible">
+                        <span class="point-vert"></span>
+                        Disponible
+                    </p>
+                    <a href="emprunter.html" class="bouton-livre">
+                        Emprunter
+                    </a>
+                </article>
+
+                <article class="carte-livre">
+                    <div class="couverture">RÉSEAUX</div>
+                    <h3>Réseaux informatiques</h3>
+                    <p>Auteur : À compléter</p>
+                    <p>Catégorie : Réseaux</p>
+                    <p class="disponible">
+                        <span class="point-vert"></span>
+                        Disponible
+                    </p>
+                    <a href="emprunter.html" class="bouton-livre">
+                        Emprunter
+                    </a>
+                </article>
+
+            </div>
+        </section>
+
+        <section>
+            <h2>Récapitulatif du catalogue</h2>
 
             <table>
-                <caption>Exemple de catalogue des livres</caption>
+                <caption>Liste des livres de démonstration</caption>
 
                 <thead>
                     <tr>
                         <th scope="col">Titre</th>
                         <th scope="col">Auteur</th>
-                        <th scope="col">Catégorie</th>
                         <th scope="col">Disponibilité</th>
+                        <th scope="col">Catégorie</th>
                     </tr>
                 </thead>
 
-               <tbody>
-                  <tr>
-                     <th scope="row">Introduction à l'informatique</th>
-                     <td>Auteur exemple 1</td>
-                     <td>Informatique</td>
-                     <td><span class="disponible">● Disponible</span></td>
-                  </tr>
-
-                   <tr>
-                      <th scope="row">Les bases de Python</th>
-                      <td>Auteur exemple 2</td>
-                      <td rowspan="2">Programmation</td>
-                      <td><span class="indisponible">● Emprunté</span></td>
-                   </tr>
-
-                   <tr>
-                     <th scope="row">Apprendre HTML et CSS</th>
-                     <td>Auteur exemple 3</td>
-                     <td><span class="disponible">● Disponible</span></td>
-                   </tr>
-
+                <tbody>
                     <tr>
-                     <th scope="row">Mathématiques générales</th>
-                     <td>Auteur exemple 4</td>
-                     <td>Mathématiques</td>
-                     <td><span class="disponible">● Disponible</span></td>
+                        <td>Algorithmique</td>
+                        <td>À compléter</td>
+                        <td>Disponible</td>
+                        <td rowspan="2">Informatique</td>
                     </tr>
-               </tbody>
+                    <tr>
+                        <td>Développement Web</td>
+                        <td>À compléter</td>
+                        <td>Emprunté</td>
+                    </tr>
+                    <tr>
+                        <td>Programmation en C</td>
+                        <td>À compléter</td>
+                        <td>Disponible</td>
+                        <td>Programmation</td>
+                    </tr>
+                </tbody>
 
-<tfoot>
-    <tr>
-        <td colspan="3">Nombre total d'ouvrages présentés</td>
-        <td>4</td>
-    </tr>
-</tfoot>
-           </table>
+                <tfoot>
+                    <tr>
+                        <td colspan="4">
+                            Catalogue de démonstration ESGAE BIBLIOTHÈQUE
+                        </td>
+                    </tr>
+                </tfoot>
+            </table>
+
         </section>
+
     </main>
-<footer>
-        <p>&copy; 2026 ESGAE BIBLIOTHÈQUE - Tous droits réservés. Créer par: Mr NKOUKA-MVOUKA,Mr NZOKOSIMA & Mme MABIALA</p>
+
+    <footer>
+        <p>&copy; 2026 ESGAE BIBLIOTHÈQUE - Tous droits réservés.</p>
     </footer>
+
 </body>
 </html>
