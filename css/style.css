@@ -1,0 +1,323 @@
+:root {
+    --bleu: #131949;
+    --noir: #4eac88;
+    --blanc: #FFFFFF;
+    --rose: #92f1c5;
+    --fond: #F7F7FA;
+    --texte: #292929;
+    --rose-clair: #4edac7;
+    --ombre: 0 3px 12px rgba(89, 163, 128, 0.986);
+}
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+   background-image: url("WhatsApp\ Image\ 2026-12-29\ at\ 17.30.08.jpeg");
+   background-size: cover;
+   background-repeat: no-repeat;
+   background-position: center;
+    color: var(--texte);
+    line-height: 1.7;
+}
+
+
+
+header {
+    background-color: var(--bleu);
+    color: var(--blanc);
+    text-align: center;
+    padding: 40px 20px;
+    border-bottom: 5px solid var(--rose);
+}
+
+header h1 {
+    font-size: 32px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: var(--rose);
+    font-size: 16px;
+}
+
+
+nav {
+    background-color: var(--noir);
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s ease;}
+
+nav a:hover,
+nav a:focus {
+    background-color: var(--bleu);
+    color: var(--blanc);
+    outline: 2px solid var(--rose);
+    outline-offset: 3px;
+}
+
+
+main {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: var(--blanc);
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: var(--ombre);
+    border-left: 4px solid var(--rose);
+}
+
+section h2 {
+    color: var(--bleu);
+    margin-bottom: 15px;
+    border-bottom: 2px solid var(--rose-clair);
+    padding-bottom: 10px;
+}
+
+section p {
+    margin-bottom: 20px;
+}
+
+
+section a {
+    display: inline-block;
+    background-color: var(--bleu);
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+section a:hover,
+section a:focus {
+    background-color: var(--noir);
+    color: var(--blanc);
+    outline: 2px solid var(--rose);
+    outline-offset: 3px;
+}
+
+
+
+section ul {
+    padding-left: 25px;
+}
+
+section li {
+    margin-bottom: 8px;
+}
+
+
+footer {
+    background-color: var(--noir);
+    color: var(--blanc);
+    text-align: center;
+    padding: 25px;
+    border-top: 4px solid var(--rose);
+}
+
+@media screen and (max-width: 600px) {
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    nav ul {
+        flex-direction: column;
+    }
+
+    nav li {
+        width: 100%;
+        text-align: center;
+    }
+
+    nav a {
+        padding: 12px;
+    }
+
+    main {
+        margin: 20px auto;
+        padding: 0 12px;
+    }
+
+    section {
+        padding: 20px;
+    }
+}
+button{
+    height: 30px;
+    width: 100px;
+    background-color: #172D50;
+    color: #F7F7FA;
+    display: inline-block;
+    background-color: var(--rose);
+    color: var(--noir);
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+button :hover,
+button:focus{
+    background-color: var(--bleu);
+    color: var(--blanc);
+    outline: 2px solid var(--rose);
+    outline-offset: 3px;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: var(--blanc);
+}
+
+caption {
+    color: var(--bleu);
+    font-weight: bold;
+    padding: 15px;
+}
+
+th, td {
+    border: 1px solid #dddddd;
+    padding: 15px;
+    text-align: left;
+}
+
+thead {
+    background-color: var(--bleu);
+    color: var(--blanc);
+}
+
+tfoot {
+    background-color: var(--rose-clair);
+    font-weight: bold;
+}
+
+.disponible {
+    color: green;
+    font-weight: bold;
+}
+
+.indisponible {
+    color: red;
+    font-weight: bold;
+}
+
+
+
+@media screen and (max-width: 600px) {
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 7px;
+    }
+}
+
+form {
+    max-width: 750px;
+    margin: 25px auto;
+}
+
+form label {
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 7px;
+    color: var(--bleu);
+    font-weight: bold;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="tel"],
+form input[type="date"],
+form textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 15px;
+    background-color: var(--blanc);
+}
+
+form input:focus,
+form textarea:focus {
+    outline: 2px solid var(--rose);
+    border-color: var(--bleu);
+}
+
+form fieldset {
+    margin-top: 25px;
+    padding: 20px;
+    border: 1px solid var(--rose);
+    border-radius: 8px;
+}
+
+form legend {
+    color: var(--bleu);
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+form fieldset label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 12px 0;
+    font-weight: normal;
+}
+
+form button {
+    display: block;
+    margin-top: 25px;
+    padding: 13px 25px;
+    background-color: var(--rose);
+    color: var(--noir);
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+form button:hover {
+    background-color: var(--bleu);
+    color: var(--blanc);
+}
+.A{
+    width: 100px;
+    height: 50px;
+}
